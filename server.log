@@ -1,0 +1,14 @@
+
+> @yc-hackathon/notion-mcp@0.1.0 dev:shttp
+> tsx src/index.ts --port 3004
+
+[dotenv@17.2.1] injecting env (1) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+Notion MCP Server listening on http://localhost:3004
+Put this in your client config:
+{
+  "mcpServers": {
+    "notion": {
+      "url": "http://localhost:3004/mcp"
+    }
+  }
+}
