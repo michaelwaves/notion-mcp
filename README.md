@@ -2,6 +2,10 @@
 
 A Model Context Protocol server for Notion API integration, providing tools to create, retrieve, and update Notion pages.
 
+<a href="https://glama.ai/mcp/servers/@michaelwaves/notion-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@michaelwaves/notion-mcp/badge" alt="Notion Server MCP server" />
+</a>
+
 ## Features
 
 - **Create Page**: Create new pages in databases or as child pages
